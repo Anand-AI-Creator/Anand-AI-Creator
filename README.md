@@ -23,7 +23,7 @@
 ---
 
 ## 📌 Featured Projects
-- 🎯 [Student Marks Predictor](https://github.com/Anand-AI-Creator/student-marks-predictor)  
+- 🎯 [Student Marks Predictor](https://github.com/Anand-AI-Creator/students-marks-predictor)  
 
 ---
 
